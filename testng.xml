@@ -1,0 +1,11 @@
+
+<suite name="SeleniumE2E" parallel="false">
+  <test name="ECommerceTests">
+    <classes>
+      <!-- Update these with your actual package + class names -->
+      <class name="com.project.tests.LoginTest"/>
+      <class name="com.project.tests.CheckoutTest"/>
+    </classes>
+  </test>
+</suite>
+

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-03T15:27:10 SGT" name="SeleniumE2E" finished-at="2025-11-03T15:27:30 SGT" duration-ms="20432">
+    <groups>
+    </groups>
+    <test started-at="2025-11-03T15:27:10 SGT" name="ECommerceTests" finished-at="2025-11-03T15:27:30 SGT" duration-ms="20432">
+      <class name="com.project.tests.CheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.CheckoutTest@217ed35e]" started-at="2025-11-03T15:27:19 SGT" name="setUp" finished-at="2025-11-03T15:27:21 SGT" duration-ms="1361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addToCartAndCheckoutFlow()[pri:0, instance:com.project.tests.CheckoutTest@217ed35e]" started-at="2025-11-03T15:27:21 SGT" name="addToCartAndCheckoutFlow" finished-at="2025-11-03T15:27:30 SGT" duration-ms="9150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartAndCheckoutFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.project.tests.CheckoutTest@217ed35e]" started-at="2025-11-03T15:27:30 SGT" name="tearDown" finished-at="2025-11-03T15:27:30 SGT" duration-ms="245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.project.tests.CheckoutTest -->
+      <class name="com.project.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.LoginTest@397fbdb]" started-at="2025-11-03T15:27:10 SGT" name="setUp" finished-at="2025-11-03T15:27:16 SGT" duration-ms="6204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLoginShowError()[pri:0, instance:com.project.tests.LoginTest@397fbdb]" started-at="2025-11-03T15:27:16 SGT" name="invalidLoginShowError" finished-at="2025-11-03T15:27:17 SGT" duration-ms="732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginShowError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.project.tests.LoginTest@397fbdb]" started-at="2025-11-03T15:27:17 SGT" name="tearDown" finished-at="2025-11-03T15:27:17 SGT" duration-ms="308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.LoginTest@397fbdb]" started-at="2025-11-03T15:27:17 SGT" name="setUp" finished-at="2025-11-03T15:27:18 SGT" duration-ms="1312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginShouldSucceed()[pri:0, instance:com.project.tests.LoginTest@397fbdb]" started-at="2025-11-03T15:27:18 SGT" name="validLoginShouldSucceed" finished-at="2025-11-03T15:27:19 SGT" duration-ms="828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginShouldSucceed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.project.tests.LoginTest@397fbdb]" started-at="2025-11-03T15:27:19 SGT" name="tearDown" finished-at="2025-11-03T15:27:19 SGT" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.project.tests.LoginTest -->
+    </test> <!-- ECommerceTests -->
+  </suite> <!-- SeleniumE2E -->
+</testng-results>
